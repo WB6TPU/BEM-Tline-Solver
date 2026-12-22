@@ -1,0 +1,9 @@
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+
+# Tkinter is part of the Python standard library but is packaged separately
+# by some Linux distributions. If "import tkinter" fails:
+#   Debian/Ubuntu:  sudo apt-get install python3-tk
+#   Fedora:         sudo dnf install python3-tkinter
+#   macOS/Windows (python.org installers): already included.
